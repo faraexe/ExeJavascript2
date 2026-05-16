@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Giải Bài Tập JS DOM</title>
+    <link rel="stylesheet" href="public/css/styles.css">
+</head>
+
+<body>
+
+    <div class="card">
+        <h2>Bài 1: Danh sách sinh viên</h2>
+        <ul id="student-list">
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Bài 2: Thay đổi kích thước</h2>
+        <p id="content">Học lập trình JavaScript cùng DOM thật thú vị!</p>
+        <div class="controls">
+            <button id="btn-up" class="btn-blue">Phóng to (+)</button>
+            <button id="btn-down" class="btn-blue">Thu nhỏ (-)</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Bài 3: Kiểm tra mật khẩu</h2>
+        <input type="password" id="pwd" placeholder="Nhập mật khẩu của bạn...">
+        <p id="msg">Độ dài mật khẩu: 0</p>
+    </div>
+
+    <div class="card">
+        <h2>Bài 4: Album ảnh</h2>
+        <div class="album-container">
+            <img id="main-img" width="450" src="public/images/10-500x300.jpg" alt="Main">
+            <div class="thumbnails">
+                <img width="77" class="thumb active" src="public/images/10-500x300.jpg" alt="1">
+                <img width="77"  class="thumb" src="public/images/20-500x300.jpg" alt="2">
+                <img width="77"  class="thumb" src="public/images/30-500x300.jpg" alt="3">
+                <img width="77"  class="thumb" src="public/images/40-500x300.jpg" alt="4">
+            </div>
+        </div>
+    </div>
+    <script src="public/js/script.js"></script>
+</body>
+
+</html>
